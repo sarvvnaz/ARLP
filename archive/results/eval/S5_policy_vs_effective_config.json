@@ -1,0 +1,24 @@
+{
+  "source": "results/final/sync_records.json",
+  "baseline": "B",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "csp": 0.1,
+    "accesses_per_resource": 80
+  },
+  "swept": "alpha",
+  "values": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "policy vs effective spin ratio (%)"
+}

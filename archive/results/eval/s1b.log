@@ -1,0 +1,6 @@
+  s1b_contention_csp020 accesses_per_resource=10: 100/100 usable, 400 rows (15s)
+  s1b_contention_csp020 accesses_per_resource=30: 100/100 usable, 800 rows (38s)
+  s1b_contention_csp020 accesses_per_resource=50: 100/100 usable, 1200 rows (70s)
+  s1b_contention_csp020 accesses_per_resource=80: 100/100 usable, 1600 rows (114s)
+  s1b_contention_csp020 accesses_per_resource=150: 100/100 usable, 2000 rows (186s)
+s1b_contention_csp020 -> results/eval/s1b_contention_csp020.json

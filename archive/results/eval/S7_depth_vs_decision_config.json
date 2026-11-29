@@ -1,0 +1,17 @@
+{
+  "source": "results/eval/decisions.json",
+  "baseline": "B",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "csp": 0.1,
+    "accesses_per_resource": 80
+  },
+  "swept": "queue depth OBSERVED at runtime (not a configured parameter)",
+  "seeds": "1..20",
+  "protocol": "Adaptive V2",
+  "decisions": 10624,
+  "metric": "share of blocked requests choosing SPIN"
+}

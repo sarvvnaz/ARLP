@@ -1,0 +1,25 @@
+{
+  "source": "results/eval/s1b_contention_csp020.json",
+  "baseline": "B",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "csp": 0.2,
+    "alpha": 1.0,
+    "edge_servers": 0
+  },
+  "swept": "accesses_per_resource",
+  "values": [
+    10,
+    30,
+    50,
+    80,
+    150
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "observed schedulability (zero deadline misses)",
+  "note": "companion to S1, which uses CSP = 0.10 and saturates above 95% for every protocol"
+}

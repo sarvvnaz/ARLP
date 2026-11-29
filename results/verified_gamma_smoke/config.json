@@ -1,0 +1,23 @@
+{
+  "settings": {
+    "num_cores": 8,
+    "num_edge_servers": 2,
+    "cores_per_edge_server": 8,
+    "edge_speeds": [
+      2.0
+    ],
+    "num_tasks": 4,
+    "num_resources": 4,
+    "heavy_only": false,
+    "u_norm": 0.5,
+    "accesses_per_resource": 80,
+    "csp": 0.1,
+    "offload_factor": 1.0
+  },
+  "alpha": 1.0,
+  "seed": 1,
+  "sets": 2,
+  "transfer_model": "fixed pre-compute delay per job; original deadline",
+  "release_model": "synchronous periodic releases over one hyperperiod",
+  "allocation": "lock-free screening, not a blocking-aware proof"
+}

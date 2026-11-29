@@ -1,0 +1,21 @@
+{
+  "baseline": "B",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "alpha": 1.0,
+    "accesses_per_resource": 80
+  },
+  "swept": "csp",
+  "values": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "observed schedulability (zero deadline misses)",
+  "raw": "results/final/sync_records.json"
+}

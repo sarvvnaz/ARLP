@@ -1,0 +1,20 @@
+{
+  "source": [
+    "results/eval/s8_contention_alpha.json",
+    "results/final/sync_records.json (alpha=1.0)"
+  ],
+  "baseline": "B",
+  "swept": "accesses_per_resource",
+  "series": "alpha",
+  "values": [
+    10,
+    30,
+    50,
+    80,
+    150
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "protocol": "Adaptive V2",
+  "metric": "policy spin ratio (%)"
+}

@@ -1,0 +1,23 @@
+{
+  "source": "results/eval/g1_resources.json",
+  "baseline": "B",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "csp": 0.1,
+    "alpha": 1.0,
+    "accesses_per_resource": 80
+  },
+  "swept": "num_resources",
+  "values": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "observed schedulability (zero deadline misses)",
+  "note": "y-axis starts at 60% because every protocol stays above that; the full range hides the only discriminating point"
+}

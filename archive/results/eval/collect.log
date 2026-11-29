@@ -1,0 +1,24 @@
+  decisions alpha=0.5 (3s)
+  decisions alpha=1.0 (5s)
+  decisions alpha=3.0 (8s)
+decisions: 10624 logged
+  s8_contention_alpha accesses_per_resource=10: 100/100 usable, 800 rows (26s)
+  s8_contention_alpha accesses_per_resource=30: 100/100 usable, 1600 rows (67s)
+  s8_contention_alpha accesses_per_resource=50: 100/100 usable, 2400 rows (124s)
+  s8_contention_alpha accesses_per_resource=80: 100/100 usable, 3200 rows (203s)
+  s8_contention_alpha accesses_per_resource=150: 100/100 usable, 4000 rows (335s)
+s8_contention_alpha -> results/eval/s8_contention_alpha.json
+  g1_resources num_resources=2: 100/100 usable, 400 rows (27s)
+  g1_resources num_resources=4: 100/100 usable, 800 rows (72s)
+  g1_resources num_resources=6: 100/100 usable, 1200 rows (134s)
+  g1_resources num_resources=8: 100/100 usable, 1600 rows (213s)
+g1_resources -> results/eval/g1_resources.json
+  g2_tasks num_tasks=4: 100/100 usable, 400 rows (45s)
+  g2_tasks num_tasks=6: 100/100 usable, 800 rows (109s)
+  g2_tasks num_tasks=8: 0/100 usable, 800 rows (109s)
+g2_tasks -> results/eval/g2_tasks.json
+  g3_cores num_cores=4: 0/100 usable, 0 rows (0s)
+  g3_cores num_cores=8: 0/100 usable, 0 rows (0s)
+  g3_cores num_cores=16: 100/100 usable, 400 rows (45s)
+  g3_cores num_cores=32: 0/100 usable, 400 rows (45s)
+g3_cores -> results/eval/g3_cores.json

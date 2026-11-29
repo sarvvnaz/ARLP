@@ -1,0 +1,24 @@
+{
+  "baseline": "B with CSP changed from 0.15 to 0.10",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "csp": 0.1,
+    "alpha": 1.0,
+    "edge_servers": 0
+  },
+  "swept": "accesses_per_resource",
+  "values": [
+    10,
+    30,
+    50,
+    80,
+    150
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "observed schedulability (zero deadline misses)",
+  "raw": "results/final/sync_records.json"
+}

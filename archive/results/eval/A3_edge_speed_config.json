@@ -1,0 +1,15 @@
+{
+  "source": "results/fig6_edge_speed.csv",
+  "baseline": "C",
+  "fixed": {
+    "u_norm": 0.8,
+    "local_cores": 8,
+    "edge_servers": 2,
+    "cores_per_edge_server": 8,
+    "csp": 0.1
+  },
+  "swept": "edge_speed",
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "allocation feasibility (%)"
+}

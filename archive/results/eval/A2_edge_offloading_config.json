@@ -1,0 +1,18 @@
+{
+  "source": "results/fig5_edge_offloading.csv",
+  "baseline": "C",
+  "fixed": {
+    "local_cores": 8,
+    "num_tasks": 4,
+    "edge_servers": 2,
+    "cores_per_edge_server": 8,
+    "edge_speed": 2.0,
+    "offload_factor": 0.25,
+    "csp": 0.1
+  },
+  "swept": "u_norm",
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "allocation feasibility (%)",
+  "note": "the simulator does not model transfer delay, so runtime R/D and runtime schedulability are not reported here"
+}

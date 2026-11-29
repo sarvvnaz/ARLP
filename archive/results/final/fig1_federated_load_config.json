@@ -1,0 +1,17 @@
+{
+  "baseline": "A",
+  "source": "results/fig1_federated_load.csv",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "heavy_only": true,
+    "csp": 0.1,
+    "edge_servers": 0,
+    "locking": "none"
+  },
+  "swept": "u_norm",
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "allocation feasibility (%)",
+  "observed_equals_allocation": true
+}

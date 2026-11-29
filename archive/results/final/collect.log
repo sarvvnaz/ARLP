@@ -1,0 +1,11 @@
+  requests=10: 400 records (15s)
+  requests=30: 800 records (39s)
+  requests=50: 1200 records (73s)
+  requests=80: 1600 records (120s)
+  requests=150: 2000 records (201s)
+  alpha sweep done: 4400 records (432s)
+  csp=0.1: 4800 records (479s)
+  csp=0.2: 5200 records (524s)
+  csp=0.3: 5600 records (567s)
+
+5600 raw records in 9.5 min -> results/final/sync_records.json

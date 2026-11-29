@@ -1,0 +1,25 @@
+{
+  "baseline": "C (platform/offloading)",
+  "base": {
+    "num_cores": 8,
+    "num_tasks": 4,
+    "cores_per_edge_server": 8,
+    "csp": 0.1
+  },
+  "edge_servers": 2,
+  "edge_speed": 2.0,
+  "offload_factor": 0.25,
+  "sweep": {
+    "u_norm": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ]
+  },
+  "sets": 100,
+  "seeds": "1..100"
+}

@@ -1,0 +1,26 @@
+{
+  "baseline": "B with CSP changed from 0.15 to 0.10",
+  "fixed": {
+    "num_cores": 16,
+    "num_tasks": 4,
+    "u_norm": 0.5,
+    "num_resources": 4,
+    "csp": 0.1,
+    "accesses_per_resource": 80,
+    "edge_servers": 0
+  },
+  "swept": "alpha",
+  "values": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "task_sets": 100,
+  "seeds": "1..100",
+  "metric": "observed schedulability (zero deadline misses); policy spin ratio = share of blocked requests choosing SPIN",
+  "fifo_alpha_invariance": "FIFO never suspends, so it is simulated once per workload and replicated across alpha; asserted by test_req2_fifo_is_unaffected_by_alpha",
+  "raw": "results/final/sync_records.json"
+}

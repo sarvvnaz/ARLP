@@ -1,0 +1,44 @@
+{
+  "baseline": "B (synchronization)",
+  "base": {
+    "num_cores": 16,
+    "u_norm": 0.5,
+    "num_tasks": 4,
+    "num_edge_servers": 0,
+    "heavy_only": true,
+    "heavy_u_min": 1.25,
+    "heavy_u_max": 3.0,
+    "heavy_theta_range": [
+      0.25,
+      0.6
+    ],
+    "heavy_core_limit": 16,
+    "generation_attempts": 800,
+    "nodes_per_task": [
+      20,
+      50
+    ],
+    "edge_prob": 0.1,
+    "periods": [
+      2000,
+      4000,
+      6000
+    ],
+    "num_resources": 4,
+    "accesses_per_resource": 80,
+    "csp": 0.15
+  },
+  "alpha": 1.0,
+  "sweep": {
+    "csp": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ]
+  },
+  "sets": 100,
+  "seeds": "1..100"
+}

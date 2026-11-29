@@ -1,0 +1,40 @@
+Collecting Adaptive V2 evaluation grid ...
+    25/900 task sets  (600 runs, 0 infeasible)  ~13.0 min left
+    50/900 task sets  (1200 runs, 0 infeasible)  ~13.1 min left
+    75/900 task sets  (1800 runs, 0 infeasible)  ~13.0 min left
+   100/900 task sets  (2400 runs, 0 infeasible)  ~12.2 min left
+   125/900 task sets  (3000 runs, 0 infeasible)  ~12.7 min left
+   150/900 task sets  (3600 runs, 0 infeasible)  ~13.2 min left
+   175/900 task sets  (4200 runs, 0 infeasible)  ~13.5 min left
+   200/900 task sets  (4800 runs, 0 infeasible)  ~13.1 min left
+   225/900 task sets  (5400 runs, 0 infeasible)  ~13.6 min left
+   250/900 task sets  (6000 runs, 0 infeasible)  ~14.2 min left
+   275/900 task sets  (6600 runs, 0 infeasible)  ~14.5 min left
+   300/900 task sets  (7200 runs, 0 infeasible)  ~14.3 min left
+   325/900 task sets  (7800 runs, 0 infeasible)  ~13.3 min left
+   350/900 task sets  (8400 runs, 0 infeasible)  ~12.4 min left
+   375/900 task sets  (9000 runs, 0 infeasible)  ~11.6 min left
+   400/900 task sets  (9600 runs, 0 infeasible)  ~10.7 min left
+   425/900 task sets  (10200 runs, 0 infeasible)  ~10.1 min left
+   450/900 task sets  (10800 runs, 0 infeasible)  ~9.6 min left
+   475/900 task sets  (11400 runs, 0 infeasible)  ~9.0 min left
+   500/900 task sets  (12000 runs, 0 infeasible)  ~8.4 min left
+   525/900 task sets  (12600 runs, 0 infeasible)  ~8.0 min left
+   550/900 task sets  (13200 runs, 0 infeasible)  ~7.6 min left
+   575/900 task sets  (13800 runs, 0 infeasible)  ~7.2 min left
+   600/900 task sets  (14400 runs, 0 infeasible)  ~6.7 min left
+   625/900 task sets  (15000 runs, 0 infeasible)  ~6.0 min left
+   650/900 task sets  (15600 runs, 0 infeasible)  ~5.4 min left
+   675/900 task sets  (16200 runs, 0 infeasible)  ~4.8 min left
+   700/900 task sets  (16800 runs, 0 infeasible)  ~4.2 min left
+   725/900 task sets  (17400 runs, 0 infeasible)  ~3.6 min left
+   750/900 task sets  (18000 runs, 0 infeasible)  ~3.1 min left
+   775/900 task sets  (18600 runs, 0 infeasible)  ~2.6 min left
+   800/900 task sets  (19200 runs, 0 infeasible)  ~2.0 min left
+   825/900 task sets  (19800 runs, 0 infeasible)  ~1.5 min left
+   850/900 task sets  (20400 runs, 0 infeasible)  ~1.0 min left
+   875/900 task sets  (21000 runs, 0 infeasible)  ~0.5 min left
+   900/900 task sets  (21600 runs, 0 infeasible)  ~0.0 min left
+
+collected 21600 runs from 900/900 usable task sets in 18.6 min
+  results/v2/summary.csv

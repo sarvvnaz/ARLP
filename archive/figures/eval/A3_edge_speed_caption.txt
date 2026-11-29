@@ -1,0 +1,1 @@
+A3. Edge capacity sensitivity. QUESTION: how strongly does edge execution speed influence placement feasibility? SWEPT: edge execution speed. FIXED (Baseline C): U_norm = 0.8, 8 local processors, 2 edge servers of 8 processors, CSP = 0.1. 100 task sets per point, seeds 1-100. METRIC: allocation feasibility; 95% Wilson intervals.
