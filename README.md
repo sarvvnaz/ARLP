@@ -5,8 +5,8 @@ When a real-time task needs a resource that is already locked, it can keep a cor
 - [Read the case study](docs/case-study.md) for the design process, published baselines, and results from the submitted thesis.
 - [Follow the implementation](docs/implementation.md) from workload generation to the locking decision.
 - [Run experiments and interpret the outputs](docs/experiments.md).
-- [Research poster (PDF, Persian)](docs/poster.pdf) — a visual overview of the problem, the ARLP decision rule, and the main results.
-- [BSc thesis (PDF, Persian)](docs/thesis.pdf) — the full methodology, experiments, and references.
+- [Research poster (PDF, Persian)](docs/thesis-poster.pdf) — a visual overview of the problem, the ARLP decision rule, and the main results.
+- [BSc thesis (PDF, Persian)](docs/thesis-report.pdf) — the full methodology, experiments, and references.
 
 ## Run the simulator
 
